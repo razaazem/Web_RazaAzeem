@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Raza Azeem Portfolio",
+  "description": "Professional Cybersecurity Portfolio for Raza Azeem, specializing in ICS/OT and Enterprise SOC security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
